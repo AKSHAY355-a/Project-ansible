@@ -187,31 +187,3 @@ This project shows how to:
 This project is a clean example of practical DevOps automation using AWS and Ansible. It demonstrates real-world server configuration management with minimal manual intervention.
 
 ***
-
-## Suggested badge block
-
-If you want a more polished GitHub look, add this near the top:
-
-```md
-![AWS](https://img.shields.io/badge/AWS-EC2-orange)
-![Ansible](https://img.shields.io/badge/Ansible-Automation-red)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-Server-E95420)
-![Nginx](https://img.shields.io/badge/Nginx-Web%20Server-brightgreen)
-```
-
-
-## Short repo description
-
-> AWS EC2-based configuration management project using Ansible to automatically install and manage Nginx on a remote Ubuntu server.
-
-## If you want it more attractive
-
-I can rewrite this into a more premium GitHub README style with:
-
-- a strong hero section,
-- badges,
-- project screenshots section,
-- architecture diagram,
-- setup steps,
-- results,
-- and a cleaner visual layout.
