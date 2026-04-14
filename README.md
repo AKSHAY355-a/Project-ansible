@@ -1,3 +1,8 @@
+![AWS](https://img.shields.io/badge/AWS-EC2-orange)
+![Ansible](https://img.shields.io/badge/Ansible-Automation-red)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-Server-E95420)
+![Nginx](https://img.shields.io/badge/Nginx-Web%20Server-brightgreen)
+
 # AWS Ansible Configuration Management
 
 Automate Linux server setup on AWS using Ansible.
